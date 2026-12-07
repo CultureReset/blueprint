@@ -1,11 +1,22 @@
-> **CultureReset fork of [palantir/blueprint](https://github.com/palantir/blueprint).** A React-based UI toolkit for the web.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/palantir/blueprint).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [palantir/blueprint](https://github.com/palantir/blueprint). A React-based UI toolkit for the web.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** Apache-2.0, from upstream.
+
+### What this fork changes
+
+Compared with upstream `develop` (checked 2026-12-07), the default branch `develop` has 1 CultureReset commit and is 69 upstream commits behind:
+
+- `7f15a00` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+**Last month (since 2026-11-07):** `7f15a00` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/palantir/blueprint). The upstream README follows unchanged.
 
 ---
 
